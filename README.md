@@ -16,4 +16,10 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py
 
 Writes the line above to `out/entry.txt` (133 characters, limit 160).
 
+## Why this line
+
+A toddler's ruling carries absolute legal force at 8:03 in the morning.
+The hallway is lava, so waiting is not procrastination, it is compliance,
+and the rescue boat being made of laundry seals the excuse.
+
 MIT licensed.
